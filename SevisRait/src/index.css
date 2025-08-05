@@ -1,0 +1,35 @@
+/* Уже есть у вас — оставьте */
+.card {
+  width: 100%;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1.5em;
+  border-radius: 12px;
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-sizing: border-box;
+  text-align: center; /* ← центрирует текст и инлайн-элементы */
+  margin: 1rem 0;     /* отступ между карточками */
+}
+
+/* Добавьте это — стили для Rating */
+.MuiRating-root {
+  font-size: 1.8rem !important; /* можно изменить размер звёзд */
+  margin: 16px auto;            /* отступы и центрирование */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;                     /* расстояние между звёздами */
+}
+
+/* Для светлой темы (если нужно) */
+@media (prefers-color-scheme: light) {
+  .card {
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    color: #213547;
+  }
+  .MuiRating-root {
+    color: #ffb400; /* золотистый цвет звёзд в светлой теме */
+  }
+}
